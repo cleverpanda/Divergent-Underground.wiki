@@ -1,4 +1,4 @@
-### # The following is a portion of code that explains how to create a compatibility plugin and add ores
+### The following is a portion of code that explains how to create a compatibility plugin and add ores
 
 ```java
 //mark this class as a plugin
