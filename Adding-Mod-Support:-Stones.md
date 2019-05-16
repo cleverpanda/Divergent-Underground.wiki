@@ -1,4 +1,4 @@
-### The following is a portion of code that explains how to create a compatibility plugin and add ores
+### The following is a portion of code that explains how to add stones
 
 ```java
 @CompatibilityPlugin("quark")
@@ -104,6 +104,5 @@ public class QuarkCompat implements ICompatibilityPlugin {
 		}
 	}
 }
-
-
 ```
+
