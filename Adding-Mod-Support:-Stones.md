@@ -1,3 +1,4 @@
+### The following is a portion of code that explains how to create a compatibility plugin and add ores
 
 ```java
 @CompatibilityPlugin("quark")
